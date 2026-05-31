@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "async-ai-jobs-example"
+version = "0.1.0"
+description = "Minimal AWS CDK Python example for asynchronous AI jobs"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+  { name = "Example Author" },
+]
+classifiers = [
+  "Programming Language :: Python :: 3.12",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Software Development :: Cloud Infrastructure",
+]
+dependencies = [
+  "aws-cdk-lib>=2.100.0",
+  "constructs>=10.0.0",
+  "boto3>=1.30.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "pytest-cov>=4.0",
+]
+
+[project.urls]
+"Source" = "https://example.com/async-ai-jobs-example"
+"Documentation" = "https://example.com/async-ai-jobs-example/docs"
